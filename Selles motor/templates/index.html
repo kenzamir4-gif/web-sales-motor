@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Motor 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand-logo">PAYROLL<span class="brand-highlight"> CIMB NIAGA</span></div>
+        <a href="https://wa.me/628978137392" class="header-btn">Hubungi</a>
+    </header>
+
+    <div class="container">
+        <!-- BANNER BARU ALA CIMB NIAGA -->
+        <div class="cimb-banner">
+            <h2 class="banner-title">Punya Motor Impian<br>Bukan Lagi Khayalan!</h2>
+            <p class="banner-subtitle">Khusus Karyawan Payroll CIMB Niaga</p>
+            
+            <div class="banner-promo-box">
+                <div class="promo-item">
+                    <span class="promo-label">Margin Flat/Bulan</span>
+                    <span class="promo-value">1.17%</span>
+                </div>
+                <div class="promo-item border-left">
+                    <span class="promo-label">Biaya Admin</span>
+                    <span class="promo-value">250rb</span>
+                </div>
+                <div class="promo-item border-left">
+                    <span class="promo-label">Tenor Hingga</span>
+                    <span class="promo-value">5 Tahun</span>
+                </div>
+            </div>
+            
+            <div class="banner-footer">
+                Dapatkan Penawaran Spesial
+            </div>
+        </div>
+
+        <input type="text" id="searchBox" placeholder="Cari tipe motor..." class="search-box">
+
+        <div class="filter-scroll">
+            <button class="filter-btn active" data-brand="all">Semua</button>
+            <button class="filter-btn" data-brand="Honda">Honda</button>
+            <button class="filter-btn" data-brand="Yamaha">Yamaha</button>
+            <button class="filter-btn" data-brand="Kawasaki">Kawasaki</button>
+            <button class="filter-btn" data-brand="Vespa">Vespa</button>
+        </div>
+
+        <div id="motor-list" class="motor-grid">
+            <p style="text-align:center; padding: 20px;">Memuat Data...</p>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            fetchMotors();
+        });
+    </script>
+</body>
+</html>

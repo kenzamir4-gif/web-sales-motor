@@ -1,0 +1,138 @@
+/* RESET & GLOBAL */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; -webkit-tap-highlight-color: transparent; }
+body { background-color: #f0f2f5; color: #333; line-height: 1.5; }
+
+/* HEADER */
+header { background: white; padding: 15px 20px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 15px rgba(0,0,0,0.05); display: flex; justify-content: space-between; align-items: center; }
+.brand-logo { font-size: 1.2rem; font-weight: 800; color: #222; }
+.brand-highlight { color: #cc0000; }
+.header-btn { background: #ce0e2d; color: white; padding: 8px 16px; border-radius: 50px; font-size: 0.85rem; text-decoration: none; font-weight: 600; box-shadow: 0 4px 10px rgba(206, 14, 45, 0.3); }
+.back-btn { text-decoration: none; font-size: 1.5rem; color: #fff; margin-right: 10px; font-weight: bold; }
+
+/* CONTAINER */
+.container { max-width: 480px; margin: 0 auto; padding: 20px; min-height: 100vh; background: #f8f9fa; padding-bottom: 80px; }
+
+/* === BANNER BARU CIMB STYLE === */
+.cimb-banner {
+    background: linear-gradient(160deg, #1a1a1a 0%, #2c2c2c 100%);
+    color: white;
+    padding: 25px 20px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-bottom: 5px solid #ce0e2d; /* Garis Merah CIMB */
+}
+
+.banner-title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 5px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.banner-subtitle {
+    font-size: 0.8rem;
+    color: #ddd;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.banner-promo-box {
+    display: flex;
+    justify-content: space-around;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(5px);
+    padding: 15px 10px;
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+    margin-bottom: 15px;
+}
+
+.promo-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 33%;
+}
+
+.border-left {
+    border-left: 1px solid rgba(255,255,255,0.2);
+}
+
+.promo-label {
+    font-size: 0.6rem;
+    color: #ccc;
+    margin-bottom: 2px;
+}
+
+.promo-value {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #fff;
+}
+
+.banner-footer {
+    font-size: 0.75rem;
+    background: #ce0e2d;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* SEARCH & FILTER */
+.search-box { width: 100%; padding: 15px 20px; border: none; border-radius: 15px; background: white; box-shadow: 0 4px 15px rgba(0,0,0,0.05); font-size: 1rem; margin-bottom: 20px; outline: none; }
+.filter-scroll { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 5px; margin-bottom: 20px; scrollbar-width: none; }
+.filter-btn { background: white; border: 1px solid #eee; padding: 10px 20px; border-radius: 50px; font-size: 0.85rem; font-weight: 600; color: #666; white-space: nowrap; cursor: pointer; transition: all 0.3s; }
+.filter-btn.active { background: #333; color: white; border-color: #333; transform: scale(1.05); }
+.filter-btn[data-brand="Honda"].active { background: #cc0000; border-color: #cc0000; }
+.filter-btn[data-brand="Yamaha"].active { background: #003399; border-color: #003399; }
+.filter-btn[data-brand="Kawasaki"].active { background: #00b300; border-color: #00b300; }
+.filter-btn[data-brand="Vespa"].active { background: #ffcc00; border-color: #ffcc00; color: #333; }
+
+/* GRID MOTOR */
+.motor-grid { display: flex; flex-direction: column; gap: 15px; }
+.card { background: white; border-radius: 16px; padding: 15px; display: flex; align-items: center; gap: 15px; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.05); transition: transform 0.2s; border: 1px solid transparent; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); border-color: #eee; }
+.brand-avatar { width: 70px; height: 70px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 800; color: white; flex-shrink: 0; text-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+.bg-honda { background: linear-gradient(135deg, #ff416c, #ff4b2b); }
+.bg-yamaha { background: linear-gradient(135deg, #0052D4, #4364F7); }
+.bg-kawasaki { background: linear-gradient(135deg, #11998e, #38ef7d); }
+.bg-vespa { background: linear-gradient(135deg, #f7971e, #ffd200); }
+.info { flex: 1; }
+.info h3 { font-size: 1rem; margin-bottom: 4px; color: #222; font-weight: 700; }
+.brand-label { font-size: 0.7rem; text-transform: uppercase; color: #999; letter-spacing: 1px; font-weight: 600; }
+.price { font-size: 1rem; font-weight: 800; color: #333; }
+.dp-badge { display: inline-block; background: #e3f2fd; color: #1976d2; padding: 3px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 600; margin-top: 5px; }
+
+/* CHAT ROOM */
+.chat-body { background-color: #efe7dd; display: flex; flex-direction: column; height: 100vh; overflow: hidden; }
+.chat-header { background: #008069; color: white; padding: 10px 15px; display: flex; align-items: center; gap: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.15); }
+.bot-profile { display: flex; align-items: center; gap: 10px; }
+.bot-avatar img { width: 40px; height: 40px; border-radius: 50%; background: white; padding: 2px; }
+.bot-info h3 { font-size: 1rem; margin: 0; }
+.bot-info p { font-size: 0.75rem; margin: 0; opacity: 0.85; }
+.dot-online { height: 8px; width: 8px; background-color: #44ff00; border-radius: 50%; display: inline-block; margin-right: 3px; }
+.chat-area { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 10px; background-image: url("https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png"); background-size: 400px; }
+.message { max-width: 85%; padding: 10px 15px; border-radius: 10px; font-size: 0.9rem; line-height: 1.4; position: relative; box-shadow: 0 1px 1px rgba(0,0,0,0.1); animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.msg-ai { align-self: flex-start; background: white; border-top-left-radius: 0; color: #333; }
+.msg-user { align-self: flex-end; background: #d9fdd3; border-top-right-radius: 0; color: #111; }
+.chat-table { width: 100%; border-collapse: collapse; margin-top: 8px; background: #f9f9f9; border-radius: 5px; overflow: hidden; font-size: 0.8rem; }
+.chat-table th { background: #eee; padding: 6px; text-align: left; color: #555; }
+.chat-table td { padding: 6px; border-bottom: 1px solid #eee; }
+.chat-table td:last-child { text-align: right; font-weight: bold; }
+.btn-action { display: block; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; margin-top: 8px; font-weight: 600; font-size: 0.9rem; transition: opacity 0.2s; }
+.btn-form { background: #007bff; color: white; }
+.btn-wa { background: #25d366; color: white; }
+.chat-img { width: 100%; max-width: 280px; height: auto; border-radius: 12px; margin-top: 8px; margin-bottom: 5px; display: block; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+.btn-action:hover { opacity: 0.9; }
+.chat-footer { background: #f0f0f0; padding: 10px; display: flex; align-items: center; gap: 10px; }
+.chat-footer input { flex: 1; padding: 12px 20px; border-radius: 25px; border: none; outline: none; background: white; font-size: 0.95rem; }
+.send-btn { background: #008069; color: white; border: none; width: 45px; height: 45px; border-radius: 50%; font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+.send-btn:active { transform: scale(0.95); }

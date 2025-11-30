@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Chat Sales</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="chat-body">
+
+    <header class="chat-header">
+        <a href="/" class="back-btn">&#8592;</a>
+        <div class="bot-profile">
+            <div class="bot-avatar">
+                <img src="https://cdn-icons-png.flaticon.com/512/4712/4712139.png" alt="Bot">
+            </div>
+            <div class="bot-info">
+                <h3>Sales Assistant AI</h3>
+                <p><span class="dot-online"></span> Online</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="chat-area" id="chat-box"></div>
+
+    <div class="chat-footer">
+        <input type="text" id="userInput" placeholder="Tanya sesuatu..." onkeypress="handleEnter(event)">
+        <button class="send-btn" onclick="sendMessage()">➤</button>
+    </div>
+
+    <script src="/static/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initChatPage();
+        });
+    </script>
+</body>
+</html>
